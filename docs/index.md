@@ -1,5 +1,5 @@
 # Hospital Network Simulation
-This is a lab to configure a hospital network in Cisco Packet Tracer. This simulation would be configured like how a hospital network would be configured in a hospital setting.
+This is a lab to configure a hospital network in Cisco Packet Tracer. This simulation would be configured like how a network would be configured in a hospital setting.
 
 ![Hospital Network Simulation](./images/Hospital_Network_Simulation.png)
 
